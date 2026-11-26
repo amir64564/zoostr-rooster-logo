@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs>
+  <linearGradient id="ember" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#ef4444"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#fde68a"/>
+  </linearGradient></defs><rect width="1024" height="1024" rx="0" fill="#08080a"/><g transform="translate(30,150)">
+  <!-- tail plumes: three boost streaks rising off the back -->
+  <g fill="none" stroke-linecap="round" stroke-width="34">
+    <path d="M300 300 C 250 250, 215 190, 225 120" stroke="url(#ember)"/>
+    <path d="M300 300 C 220 275, 165 230, 140 165" stroke="url(#ember)" opacity="0.85"/>
+    <path d="M300 300 C 205 305, 135 290, 90 240" stroke="#c2f53c"/>
+  </g>
+  <!-- the Z body -->
+  <path d="M262 250 H690 L392 600 H770 V700 H246 L548 350 H262 Z" fill="#ede9e0"/>
+  <!-- comb: three flame peaks (the Hearth's fire) -->
+  <path d="M612 228 C 600 180, 618 140, 640 112 C 650 150, 664 165, 676 170 C 674 130, 692 95, 722 72 C 728 118, 742 140, 756 150 C 764 128, 784 112, 806 106 C 800 150, 800 200, 790 280 L612 280 Z" fill="url(#ember)"/>
+  <!-- head -->
+  <circle cx="700" cy="292" r="98" fill="#ede9e0"/>
+  <!-- beak -->
+  <path d="M786 262 L880 300 L786 336 Z" fill="#c2f53c"/>
+  <!-- eye -->
+  <circle cx="722" cy="276" r="19" fill="#08080a"/>
+  <circle cx="728" cy="270" r="6" fill="#ede9e0"/>
+  <!-- wattle -->
+  <path d="M770 345 C 800 350, 812 390, 792 420 C 772 445, 742 420, 748 388 C 752 365, 758 352, 770 345 Z" fill="url(#ember)"/>
+</g></svg>
